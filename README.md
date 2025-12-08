@@ -1,14 +1,41 @@
-# Hi, I'm Zain Amin! 👋
+# Hi, I'm Zain Amin 👋  
+### Senior Backend Developer | Laravel & PHP Specialist
 
-I'm a Backend Developer specializing in PHP/Laravel, currently based in Karachi. Welcome to my GitHub profile!
+I'm a passionate Backend Developer with **5+ years of experience** building scalable web applications, high-performance REST APIs, and optimized backend architectures. I specialize in **Laravel, PHP, MySQL, API integrations**, and developing secure, reliable systems for high-traffic platforms.
 
-## About Me
+---
 
-- 🔭 I'm currently working on [Koyal CMS](https://github.com/zainamin43/Koyal-CMS).
-- 🌱 I'm passionate about backend development and exploring new technologies.
-- 💬 Ask me about PHP, Laravel, or anything related to backend development.
-- 📫 How to reach me: [Email](mailto:zainamin43@gmail.com) | [LinkedIn](https://www.linkedin.com/in/zainamin43/)
+## 🚀 Tech Stack & Tools
+- **Languages:** PHP, JavaScript  
+- **Frameworks:** Laravel, Livewire  
+- **Databases:** MySQL, MSSQL, Oracle  
+- **Tools & Platforms:** Git, GitHub, GitLab, AWS (S3), Firebase, Redis  
+- **Other Skills:** REST APIs, Payment Gateway Integration, Queue Systems, XML, HLS Streaming  
 
-## My GitHub Stats
+---
 
-![Zain's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zainamin43&show_icons=true&theme=radical)
+## 🏆 Featured Projects
+### 🔹 **Ritude CMS**  
+Scalable CMS handling **21k+ daily transactions** using queues, Redis caching, and Laravel optimization.
+
+### 🔹 **Koyal CMS & API**  
+REST API platform powering React apps with queuing, media delivery, and multi-service integrations.
+
+### 🔹 **InspectoSafe**  
+Inspection & equipment tracking system using QR-based scanning.
+
+### 🔹 **MyEdulogic**  
+Education platform with chat, activity logs, attendance, and multi-role architecture.
+
+---
+
+## 📈 What I’m Working On
+- Advanced system design  
+- Optimizing large-scale APIs  
+- Learning MERN Stack & Python  
+
+---
+
+## 📫 Connect With Me  
+- **LinkedIn:** https://linkedin.com/in/zainamin43  
+- **Email:** zainamin43@gmail.com  
