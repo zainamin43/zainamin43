@@ -1,7 +1,7 @@
 # Hi, I'm Zain Amin 👋  
 ### Senior Backend Developer | Laravel & PHP Specialist
 
-I'm a passionate Backend Developer with **5+ years of experience** building scalable web applications, high-performance REST APIs, and optimized backend architectures. I specialize in **Laravel, PHP, MySQL, API integrations**, and developing secure, reliable systems for high-traffic platforms.
+I'm a passionate Backend Developer with **6 years of experience** building scalable web applications, high-performance REST APIs, and optimized backend architectures. I specialize in **Laravel, PHP, MySQL, API integrations**, and developing secure, reliable systems for high-traffic platforms.
 
 ---
 
