@@ -20,7 +20,7 @@ I design and optimize backend systems that have to hold up in production: a bank
 
 | Project | What it does | Engineering highlights |
 |---|---|---|
-| **Banking CRM** | Contact-center CRM for a leading Pakistani bank: customers, accounts, debit/credit cards, complaints, e-forms | Current work · Laravel |
+| **Banking CRM** | Contact-center CRM for a leading Pakistani bank: customers, accounts, debit/credit cards, complaints, e-forms | Current work · core PHP |
 | **Ritude** | Music & naat distribution: upload → moderation → distribution to Spotify, TikTok, Amazon, Deezer, Anghami | DDEX XML · chunked S3 uploads · queues · 22-table data model |
 | **Koyal (koyal.pk)** | Music platform APIs and CMS | Carrier billing (daily/weekly/monthly) · Lambda HLS pipeline · S3 · reporting |
 | **HR Suite** | HR management system | SAP integration (SAP data → JSON) |
